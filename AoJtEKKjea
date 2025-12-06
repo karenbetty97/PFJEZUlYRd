@@ -1,0 +1,10 @@
+```python
+import random
+
+def generate_random_number():
+    num_list = [random.randint(1, 100) for _ in range(10)]
+    return max(num_list)
+
+result = generate_random_number()
+print(result)
+```
